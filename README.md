@@ -1,5 +1,9 @@
 # png-squeeze — make.fun entry
 
+[![make.fun](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![rank](https://make.fun/badge/png-squeeze-01-run-20261127/thaotb30fec-dev/makefun-png-squeeze/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![reward](https://make.fun/badge/png-squeeze-01-run-20261127/thaotb30fec-dev/makefun-png-squeeze/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+
 Squeezes screenshots into the smallest possible lossless PNGs.
 
 ## What it does
@@ -79,6 +83,6 @@ at the scale's size earns 666.67 points).
    **Submit an entry**, paste the repo URL (or the commit link) and the
    bundle if asked — this bounty needs no bundle or transcripts.
 3. Sign the submission in the linked Solana wallet (the owner wallet
-   is `EpJcTtez8XYZ36tbKz27ByaXn17v4HWT26ugf1564fF5`).
+   is `5cmSw2uQJRdSuicmWEzKyXcarQU6gAH5s5Js1GFkjBjK`).
 4. Deadline: 2026-11-29 12:00 +07. At most 10 submissions/day, 20
    total; the most recent before the deadline is final.
